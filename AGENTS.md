@@ -25,3 +25,7 @@ libraries and where each is. [README.md](./README.md) says what every key means.
 python3 scripts/check.py                       # must print ok
 media library check <a clone of the library>   # for every library you added
 ```
+
+## Skill
+
+[`.agents/skills/media-library-index/SKILL.md`](./.agents/skills/media-library-index/SKILL.md) has how to list a library and keep an index of your own.
